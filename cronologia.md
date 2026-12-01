@@ -412,3 +412,12 @@
 
 ---
 
+## [2026-11-05] - Change.org
+* **Tipo de actor:** `N/A`
+* **Postura:** `Pro-Protección Federal`
+* **Detalle:** Se ha publicado una actualización de petición en Change.org advirtiendo que el futuro del lobo mexicano sigue en juego. La iniciativa busca movilizar apoyo ciudadano para garantizar la conservación continua de esta subespecie en peligro.
+* **Cita:** *"El futuro del lobo mexicano sigue en juego."*
+* **Fuente:** [Noticia](https://news.google.com/rss/articles/CBMijgFBVV95cUxOM0hwVzZGbDQwektLWXpTdU85bV9ZMkQtdS1EMms2ZnBwTjZZZVBtTmRadEtTR2pEUGY4YlJLb3g2amdWQjE5amxqX1RZbWF2d1FneExZUVFBXzhyT25UZ19BdjNsN01PVi10cE81dDZINGdMdWpZRy1KM2lWaWtqV1d4UFdmOE1mSTNTNHZR?oc=5)
+
+---
+
