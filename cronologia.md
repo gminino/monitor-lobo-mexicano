@@ -421,3 +421,12 @@
 
 ---
 
+## [2026-09-15] - Donald Trump
+* **Tipo de actor:** `N/A`
+* **Postura:** `Pro-Desclasificación`
+* **Detalle:** El presidente Trump ordenó a las agencias federales un plazo de 90 días para evaluar la eliminación de las protecciones bajo la Ley de Especies en Peligro de Extinción para los lobos. Esta medida genera preocupación entre los conservacionistas sobre el futuro de la recuperación de especies como el lobo mexicano.
+* **Cita:** *"Trump gives feds 90 days to consider removing endangered species protections for wolves"*
+* **Fuente:** [Noticia](https://news.google.com/rss/articles/CBMijwJBVV95cUxPRUMwenN6RGc2SFd5Unh0SzgxWU82djFnUmJqN0hDckw4QzcxNDdONk5peHo2Q1dFV05mR0Yxd0xjRDNSVlk3Vkt4WFZOZ3ZjdWo1a1lKN0pQTlNkYnA1YnltemZUN3ZEYjUzWFQ5MkY2WUdmaGdmb1NIa2JsQ0w3bFVqYlFILWlvYkY3TFdvTlJkQV9PNW5yZnBlSFgtYndycmtaTkRIM0dlNTFfV1hMMVBQdGtwWmZMc0NHZ0xhSE1TQWgxZ1ZhOEVaLVRXb2IzMnpmNUNsZE1WbEpkNWRKLTJ5ZnJWaWI3V3ZkNHZEdlFEdWhKemt5TnBXdVJBT0tUNjlvX3NiRkFhbWxCaTlj?oc=5)
+
+---
+
